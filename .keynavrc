@@ -80,6 +80,17 @@ alt+l move-right 150,warp
 # Phím 'c': Thu nhỏ khung ngắm lại thành ô vuông 40x40 pixel ngay tại vị trí trỏ chuột
 c cursorzoom 200 200
 
+# Phím 1 đến 9: Điều chỉnh khung ngắm theo kích thước tăng dần ngay tại vị trí trỏ chuột
+1 cursorzoom 100 100
+2 cursorzoom 200 200
+3 cursorzoom 300 300
+4 cursorzoom 400 400
+5 cursorzoom 500 500
+6 cursorzoom 600 600
+7 cursorzoom 700 700
+8 cursorzoom 800 800
+9 cursorzoom 900 900
+
 # Phím Backspace để Undo bước cắt lưới vừa rồi
 BackSpace history-back
 
